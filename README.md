@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Max Altree
 
-<!--
-**qwerty666111/qwerty666111** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small, focused onchain tools that make crypto feel less like a chore.
 
-Here are some ideas to get you started:
+Right now I'm shipping **[NanoCLI](https://github.com/qwerty666111/nanocli)** — a one-command batch payment tool for Arc Testnet. It combines a verified Solidity contract, a Next.js UI, a Python CLI, and (soon) an AI agent that handles payouts for you.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## What I care about
+
+- **Real contracts, real testnet**: no mocks, no fake "success" states.
+- **Wallet-first security**: the app never touches private keys.
+- **Tiny surface, huge leverage**: one transaction, up to a hundred recipients.
+
+## Stack I work with
+
+- Solidity / Hardhat
+- TypeScript / Next.js / Viem / Wagmi
+- Python / Web3.py
+- AI agents for onchain workflows
+
+## Currently
+
+- Shipping the NanoCLI contest build.
+- Learning more about AI agent orchestration.
+- Looking for feedback from builders on Arc and EVM chains.
+
+## Contact
+
+- GitHub: [@qwerty666111](https://github.com/qwerty666111)
+- NanoCLI: [github.com/qwerty666111/nanocli](https://github.com/qwerty666111/nanocli)
